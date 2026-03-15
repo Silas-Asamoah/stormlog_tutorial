@@ -67,7 +67,7 @@ bash run_all.sh
 
 ## Output Artifacts
 
-Each script writes generated data under `artifacts/` and CLI logs under `logs/`. Those directories are ignored in git so readers can regenerate them locally.
+Each script writes generated data under `artifacts/` and CLI logs under `logs/`.
 
 ## Notes
 

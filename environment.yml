@@ -1,0 +1,11 @@
+name: stormlog-tutorial-mps
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - matplotlib
+  - pip
+  - pip:
+      - stormlog[viz,tui]
+      - torch>=2.2
